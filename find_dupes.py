@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-
+# todo exclude .DS_Store
 import os
 import sys
 import shlex
@@ -8,8 +8,6 @@ import hashlib
 import argparse
 from pathlib import Path
 from collections import defaultdict
-
-
 from datetime import datetime
 
 def create_filename_with_date(base_name='move_duplicates', extension='sh'):
