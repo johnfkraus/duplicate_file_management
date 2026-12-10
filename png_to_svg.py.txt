@@ -1,6 +1,6 @@
 
 
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">
+svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">
   <image width="{width}" height="{height}" href="data:image/png;base64,{data}"/>
 </svg>'''
 
